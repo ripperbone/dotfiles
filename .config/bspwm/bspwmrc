@@ -2,7 +2,6 @@
 
 pgrep -x sxhkd > /dev/null || sxhkd &
 pgrep -x polybar > /dev/null || polybar bar1 &
-pgrep -x compton > /dev/null || compton &
 
 bspc monitor -d 1 2 3 4
 

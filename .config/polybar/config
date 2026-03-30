@@ -3,7 +3,7 @@
 
 
 [bar/bar1]
-   font-0 = "Nimbus Sans:style=bold:size=10;0"
+   font-0 = "FantasqueSansM Nerd Font:style=italic:size=14;0"
    background = #aa2E3440
    foreground = #ffffff
    bottom = false
@@ -13,7 +13,7 @@
    module-margin-right = 1
    modules-left = bspwm
    modules-center =
-   modules-right = date mpd pulseaudio
+   modules-right = date pulseaudio
    wm-restack = bspwm
 
 [module/date]
@@ -26,12 +26,6 @@
    interval = 5
    format-volume = "vol: <label-volume>"
    format-muted = "vol: --"
-
-[module/mpd]
-   type = internal/mpd
-   interval = 2
-   label-song = %title% - %artist%
-   label-song-maxlen = 40
 
 [module/bspwm]
    type = internal/bspwm

@@ -1,9 +1,7 @@
 #!/bin/bash
 
-if [ "${DESKTOP_SESSION}" = "bspwm" ]; then
+if command -v bspwm > /dev/null 2>&1; then
    i3lock --ignore-empty-password --no-unlock-indicator --image="$HOME/Pictures/wallpapers/abstract_dim.png"
-elif [ "${DESKTOP_SESSION}" = "cinnamon" ]; then
-   cinnamon-screensaver-command -l
 else
    xdg-screensaver lock
 fi

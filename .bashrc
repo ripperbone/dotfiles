@@ -3,28 +3,15 @@ export EDITOR=vi
 
 export PS1='[\u@\h \w]\$ '
 
-export GOPATH="${HOME}/code/go"
-
-export USER_PATH_ADDITIONS="${HOME}/code/scripts:\
-${HOME}/code/python:\
-${GOPATH}/bin:\
-${HOME}/.local/bin:\
-${HOME}/.npm-global/bin:\
-${HOME}/.cabal/bin:\
-${HOME}/.cargo/bin"
-
-export PATH="${USER_PATH_ADDITIONS}:${PATH}"
+export PATH="${HOME}/.local/bin:${PATH}"
 
 export HISTCONTROL=ignoredups
 export HISTIGNORE="clear:history"
 
 
-export JQ_COLORS="1;30:0;39:0;39:0;39:0;36:1;39:1;39"
 
 # use ls colors
 alias ls='ls --color=auto'
-test -f ~/.aliases && . ~/.aliases
-test -f ~/.functions && . ~/.functions
 
 
 # DEFINE FUNCTIONS
@@ -36,12 +23,28 @@ function set-terminal-title() {
    fi
 }
 
-if [[ $- =~ "i" ]]; then
-   # shell is interactive
-   set-terminal-title "bash"
-fi
+#if [[ $- =~ "i" ]]; then
+#   # shell is interactive
+#   set-terminal-title "bash"
+#fi
+
+function czdate() {
+   LC_ALL=cs_CZ.UTF-8 date +"%A %d %B %Y %H:%M:%S %Z"
+}
 
 test -f /etc/bash_completion && . /etc/bash_completion
+test -f /etc/bash.bashrc && . /etc/bash.bashrc
 test -f ~/.bash_completions && . ~/.bash_completions
 
 set -o vi
+alias la='ls -a'
+alias ll='ls -lh'
+alias l='ls'
+alias sl=ls
+alias mv='mv -v'
+alias cp='cp -v'
+alias rm='rm -v'
+alias rmdir='rmdir -v'
+
+alias lock='lock_screen'
+alias logout='logout_session'

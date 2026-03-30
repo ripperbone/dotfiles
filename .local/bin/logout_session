@@ -1,6 +1,6 @@
 #!/bin/bash
 
-if [ "${DESKTOP_SESSION}" = "bspwm" ]; then
+if command -v "bspwm" > /dev/null 2>&1; then
    bspc quit
 elif [ "${DESKTOP_SESSION}" = "gnome" ]; then
    gnome-session-quit
