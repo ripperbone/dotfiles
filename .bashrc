@@ -7,7 +7,7 @@ export EDITOR=vi
 
 export PS1='[\u@\h \w]\$ '
 
-export PATH="${HOME}/.local/bin:${PATH}"
+export PATH="${HOME}/code/scripts:${HOME}/.local/bin:${PATH}"
 
 export HISTCONTROL=ignoredups
 export HISTIGNORE="clear:history"
