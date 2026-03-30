@@ -1,4 +1,8 @@
 
+test -f /etc/bash_completion && . /etc/bash_completion
+test -f /etc/bash.bashrc && . /etc/bash.bashrc
+test -f ~/.bash_completions && . ~/.bash_completions
+
 export EDITOR=vi
 
 export PS1='[\u@\h \w]\$ '
@@ -32,9 +36,6 @@ function czdate() {
    LC_ALL=cs_CZ.UTF-8 date +"%A %d %B %Y %H:%M:%S %Z"
 }
 
-test -f /etc/bash_completion && . /etc/bash_completion
-test -f /etc/bash.bashrc && . /etc/bash.bashrc
-test -f ~/.bash_completions && . ~/.bash_completions
 
 set -o vi
 alias la='ls -a'
