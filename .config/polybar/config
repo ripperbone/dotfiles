@@ -13,7 +13,7 @@
    module-margin-right = 1
    modules-left = bspwm
    modules-center =
-   modules-right = date pulseaudio
+   modules-right = date pulseaudio tray
    wm-restack = bspwm
 
 [module/date]
@@ -26,6 +26,11 @@
    interval = 5
    format-volume = "vol: <label-volume>"
    format-muted = "vol: --"
+
+[module/tray]
+   type = internal/tray
+   format-margin = 8px
+   tray-spacing = 8px
 
 [module/bspwm]
    type = internal/bspwm
